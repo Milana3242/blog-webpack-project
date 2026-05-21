@@ -1,0 +1,1 @@
+export {App} from '../<FTName>/ui/<FTName>'
